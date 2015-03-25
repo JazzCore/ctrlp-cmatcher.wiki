@@ -15,7 +15,7 @@
       Then compile C module and install it as a Python module:
 
       ```sh
-      cd ~/.vim/bundle/ctrlp-cmatcher/autoload/
+      cd ~/.vim/bundle/ctrlp-cmatcher/autoload
       [sudo] python setup.py install
       ```
   * On Windows:
