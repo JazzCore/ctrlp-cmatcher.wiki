@@ -16,7 +16,7 @@
 
       ```sh
       cd ~/.vim/bundle/ctrlp-cmatcher/autoload
-      [sudo] python setup.py install
+      python setup.py install
       ```
   * On Windows:
 
