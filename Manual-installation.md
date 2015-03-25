@@ -8,13 +8,13 @@
 
       First, get Python header files. Example for Debian/Ubuntu:
 
-      ```bash
+      ```sh
       [sudo] apt-get install python-dev
       ```
 
       Then compile C module and install it as a Python module:
 
-      ```bash
+      ```sh
       cd ~/.vim/bundle/ctrlp-cmatcher/autoload/
       [sudo] python setup.py install
       ```
@@ -28,7 +28,7 @@
 
       Then go to ``ctrlp-cmatcher\autoload`` dir and run:
 
-      ```bash
+      ```
       python setup.py build --compiler=mingw32
       python setup.py install
       ```
