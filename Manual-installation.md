@@ -1,7 +1,7 @@
 1. Get extension files with your favorite method. Example for Vundle:
 
     ```vim
-    Bundle 'JazzCore/ctrlp-cmatcher'
+    Plugin 'JazzCore/ctrlp-cmatcher'
     ```
 2. Compile C extension.
   * On Linux:
