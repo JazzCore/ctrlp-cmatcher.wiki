@@ -4,7 +4,7 @@
     Plugin 'JazzCore/ctrlp-cmatcher'
     ```
 2. Compile C extension.
-  * On Linux:
+  * On Linux/Unix systems:
 
       First, get Python header files. Example for Debian/Ubuntu:
 
